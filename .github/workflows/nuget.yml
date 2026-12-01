@@ -30,7 +30,7 @@ jobs:
         run: cargo build --release
 
       - name: Setup NuGet
-        uses: NuGet/setup-nuget@v2
+        uses: NuGet/setup-nuget@v4
 
       - name: Pack NuGet Package
         run: nuget pack winscroller-alt-tab.nuspec -OutputDirectory target
